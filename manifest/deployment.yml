@@ -24,7 +24,9 @@ spec:
               containerPort: 3000
               protocol: TCP
 
-
+          envFrom:
+            - secretRef:
+                name: notes-api-secret
           resources:
             requests:
               cpu: 100m
