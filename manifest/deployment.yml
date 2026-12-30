@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: notes-api
-          image: sagnick48/notesapi:latest
+          image: sagnick48/notesapi:a2972cc230309130feedb08e314ce9a2cad320be
           imagePullPolicy: IfNotPresent
 
           ports:
