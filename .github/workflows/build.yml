@@ -50,4 +50,6 @@ jobs:
 
           git add manifest/deployment.yml
           git commit -m "Update Notes API image"
-          git push
+
+          git pull --rebase origin main
+          git push origin HEAD:main
